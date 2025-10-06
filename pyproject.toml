@@ -1,0 +1,12 @@
+[project]
+name = "etl-pipeline"
+version = "0.1.0"
+description = "A simple ETL pipeline project"
+authors = [{ name = "Vincent" }]
+requires-python = ">=3.10"
+
+dependencies = [
+    "pandas",
+    "sqlalchemy",
+    "pyyaml",
+]

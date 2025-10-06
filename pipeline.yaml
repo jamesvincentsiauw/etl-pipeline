@@ -1,0 +1,11 @@
+extract:
+  path: data/input.csv
+
+transform:
+  min_salary_avg: 3000
+  types:
+    - Full-Time
+
+load:
+  db_path: data/output.db
+  table: cleaned_data

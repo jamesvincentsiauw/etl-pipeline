@@ -1,0 +1,8 @@
+job_id,Title,Company,Location,Type,Salary,Posted_date,Description
+1 , hvac technician , Acme HVAC Ltd ,Nelson ,Fulltime ,2000 - 5000 NZD/month,2025-10-01,"Maintain and repair HVAC systems"
+2, painter foreman,ColorPro Co, Invercargill,fulltime,2800-3200 NZD,2025/09/28,"Oversee painting jobs & crew"
+3, automotive mechanic ,FastFix Motors ,Auckland ,Part-Time ,3500 NZD,30-09-2025 ,"Service and repair vehicles."
+4,LandsCaper , GreenScapes Ltd ,Queenstown,full-time, 2500 - 3000 NZD/month,2025-10-02,"Landscape design, planting, maintenance"
+5,security technician, SafeGuard Security,Christchurch ,FullTime, 3000-3500,2025-09-29,"Install & maintain security systems"
+6, data entry clerk ,QuickData Solutions,Wellington, Casual, 1800 - 2200 NZD, 2025-10-03,"Enter data from multiple sources"
+7,,Unknown Corp, Hamilton,fulltime,3000-4000 NZD,2025-10-01,"Job title missing"
